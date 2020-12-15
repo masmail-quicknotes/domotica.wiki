@@ -1,6 +1,3 @@
-# Welcome to the domotica wiki!
- 
-
 ***
 
 Empezando con la **Domótica**.
