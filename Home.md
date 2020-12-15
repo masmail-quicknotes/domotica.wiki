@@ -6,13 +6,13 @@ Empezando con la **Domótica**.
 
 - [Protocolo IEEE 802.15.4 y Zigbee](./Protocolo-IEEE-802.15.4-y-Zigbee)
 
-- [Domótica para Dummies. Empezando con el kit de LidL Smart Home:](./domotica_lidl_home.md)
+- [Domótica para Dummies. Empezando con el kit de LidL Smart Home:](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home)
 
-  - [Componentes](./domotica_lidl_home.md#componentes)
-  - [Instalación APP Lidl Home](./domotica_lidl_home.md#instalación-app-lidl-home)
-  - [Smart Actions](./domotica_lidl_home.md#smart-actions)
-  - [Smart Automations](./domotica_lidl_home.md#smart-automations)
-  - [Integración con Google Assistant](./domotica_lidl_home.md#integración-con-google-assistant)
+  - [Componentes](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home#componentes)
+  - [Instalación APP Lidl Home](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home#instalación-app-lidl-home)
+  - [Smart Actions](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home#smart-actions)
+  - [Smart Automations](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home#smart-automations)
+  - [Integración con Google Assistant](./Domótica-para-Dummies.-Empezando-con-el-kit-de-LIDL-Smart-Home#integración-con-google-assistant)
 
 - [_EN CONSTRUCCION_:  Instalación de un coordinador ZigBee en una RasPi]
 
