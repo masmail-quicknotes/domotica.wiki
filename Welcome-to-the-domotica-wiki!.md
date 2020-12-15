@@ -6,7 +6,7 @@ Welcome to the domotica wiki!
 
 Empezando con la **Domótica**.
 
-- [Protocolo IEEE 802.15.4 y Zigbee](./Protocolo-IEEE-802.15.4-y-Zigbee.md)
+- [Protocolo IEEE 802.15.4 y Zigbee](./Protocolo-IEEE-802.15.4-y-Zigbee)
 
 - [Domótica para Dummies. Empezando con el kit de LidL Smart Home:](./domotica_lidl_home.md)
 
