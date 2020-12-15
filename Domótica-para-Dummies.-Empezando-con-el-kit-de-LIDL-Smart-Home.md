@@ -30,7 +30,7 @@ Acciones inteligentes `Pulse para Ejecutar`:
 
 1. Ejemplo: Bombilla ON
 
-![Imagen Bombilla ON](./bombilla_on.png)
+![Imagen Bombilla ON](../blob/main/bombilla_on.png)
 
 1. Ejemplo: Bombilla OFF
 
