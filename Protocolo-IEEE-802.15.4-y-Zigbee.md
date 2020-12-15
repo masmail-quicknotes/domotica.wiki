@@ -4,7 +4,7 @@
 - IEEE 802.15.4 controla las capas Física y MAC.
 
 ## Caracteristicas del IEEE 802.15.4:
-- **Baja velocidad de datos** y distancias cortas hacen que se requiera muy baja potencia.
+- **Baja velocidad de datos** y distancias cortas hacen que se requiera muy baja potencia.ieee_802.15.5_zigbee.md
 - Dispositivos **consumen muy poca energia**. Entre un 2% y un 10% que los dispositivos Bluetooth o WiFi.
 - Vida de las baterias de años.
 - Redes de muy baja complejidad.
