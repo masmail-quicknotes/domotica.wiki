@@ -1,6 +1,5 @@
-Welcome to the domotica wiki!
-
-# domotica 
+# Welcome to the domotica wiki!
+ 
 
 ***
 
