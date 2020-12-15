@@ -30,23 +30,23 @@ Acciones inteligentes `Pulse para Ejecutar`:
 
 1. Ejemplo: Bombilla ON
 
-![Imagen Bombilla ON](../blob/main/bombilla_on.png)
+![Imagen Bombilla ON](https://github.com/masmail-quicknotes/domotica/blob/main/bombilla_on.png)
 
 1. Ejemplo: Bombilla OFF
 
-![Imagen Bombilla OFF](../bombilla_off.png)
+![Imagen Bombilla OFF](https://github.com/masmail-quicknotes/domotica/blob/main/bombilla_off.png)
 
 1. Ejemplo: Leds ON
 
-![Imagen Leds ON](./leds_on.png)
+![Imagen Leds ON](https://github.com/masmail-quicknotes/domotica/blob/main/leds_on.png)
 
 1. Ejemplo: Leds OFF
 
-![Imagen Leds OFF](./leds_off.png)
+![Imagen Leds OFF](https://github.com/masmail-quicknotes/domotica/blob/main/leds_off.png)
 
 1. Resumen acciones.
 
-![Imagen resumen acciones](./pulse_para_ejectuar.png)
+![Imagen resumen acciones](https://github.com/masmail-quicknotes/domotica/blob/main/pulse_para_ejectuar.png)
 
 # Smart Automations
 
@@ -54,15 +54,15 @@ Automatizaciones inteligentes:
 
 1. Ejemplo: Apagar bombilla a los 3 minutos de encenderse.
 
-![Imagen Bombilla OFF 3min](./bombilla_off_3min.png)
+![Imagen Bombilla OFF 3min](https://github.com/masmail-quicknotes/domotica/blob/main/bombilla_off_3min.png)
 
 1. Ejemplo: Encender bombilla en puesta de sol.
 
-![Imagen Bombilla ON puesta sol](./bombilla_on_puesta_sol.png)
+![Imagen Bombilla ON puesta sol](https://github.com/masmail-quicknotes/domotica/blob/main/bombilla_on_puesta_sol.png)
 
 1. Ejemplo: Si movimiento encender bombilla en 1s.
 
-![Imagen Si movimiento encender bombilla en 1s](./bombilla_on_pir.png)
+![Imagen Si movimiento encender bombilla en 1s](https://github.com/masmail-quicknotes/domotica/blob/main/bombilla_on_pir.png)
 
 # Integración con Google Assistant
 
